@@ -1,6 +1,6 @@
 module github.com/limit7412/analytics_notifications_slack
 
-go 1.27.4
+go 1.27.5
 
 require (
 	github.com/aws/aws-lambda-go v1.55.1
